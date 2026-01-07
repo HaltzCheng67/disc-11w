@@ -95,7 +95,12 @@
     minimatch "^3.0.4"
     strip-json-comments "^3.1.1"
 
-"@hazmi35/eslint-config@^3.3.0", "@hazmi35/eslint-config@^3.4.0":
+"@hazmi35/eslint-config@^15.2.2":
+  version "15.2.2"
+  resolved "https://registry.yarnpkg.com/@hazmi35/eslint-config/-/eslint-config-15.2.2.tgz#9b1d1ddec1be8ac15f1522938fed8e0e7fa1bc82"
+  integrity sha512-HOlI5zeCON79RGYpDunGDyh7Bcw4r7lr98r75x0KoLjQa7PzUGSlDpXEo6IIabOnToOFW+P+azNDrxkT4m9j2w==
+
+"@hazmi35/eslint-config@^3.3.0":
   version "3.4.0"
   resolved "https://registry.yarnpkg.com/@hazmi35/eslint-config/-/eslint-config-3.4.0.tgz#279870615a2e939f415105db6382458395e0627a"
   integrity sha512-TxyxydtJOZfEpI5TUngLun+CQTTpV3zPG9iuyEIk1gdDdV3TulXri7xD6qOU7A4FVuARkE/KLE6UyT37btbBAg==
